@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0" />
+  <title>Eco‑Adventure: Learn & Jump!</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="game"></div>
+  <div id="testBanner"></div>
+  <div id="errorOverlay"><div id="errorBox">An error occurred while starting the game.<br><button id="retryBtn">Retry</button></div></div>
+
+  <!-- Mobile touch controls (DOM overlay above the canvas) -->
+  <div class="touch-controls" id="touchControls" style="display:none">
+    <div style="display:flex; gap:14px;">
+      <div class="touch-btn" id="btnLeft">◀</div>
+      <div class="touch-btn" id="btnRight">▶</div>
+    </div>
+    <div class="touch-btn" id="btnJump">⤒</div>
+  </div>
+
+  <div class="footer">
+    <strong>Eco‑Adventure</strong>
+    <span>Move with ◀ ▶ and jump with SPACE. On mobile, use the green buttons.</span>
+    <button id="resetBtn">Restart</button>
+    <span style="margin-left:auto">© You</span>
+  </div>
+
+  <!-- Entry point: uses ES Modules -->
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
